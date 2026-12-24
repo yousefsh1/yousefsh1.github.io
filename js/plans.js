@@ -1,15 +1,1 @@
-/* plans: the light on a card and the fill of its button follow the pointer */
-(() => {
-  const at = (el, e, x, y) => {
-    const box = el.getBoundingClientRect();
-    el.style.setProperty(x, `${e.clientX - box.left}px`);
-    el.style.setProperty(y, `${e.clientY - box.top}px`);
-  };
-  document.querySelectorAll('.plan').forEach(card =>
-    card.addEventListener('pointermove', e => at(card, e, '--mx', '--my')));
-  document.querySelectorAll('.plan-btn, .about-actions a, .btn, .cta-btn').forEach(btn => {
-    // the fill grows from where the pointer came in and drains to where it left
-    btn.addEventListener('pointerenter', e => at(btn, e, '--bx', '--by'));
-    btn.addEventListener('pointerleave', e => at(btn, e, '--bx', '--by'));
-  });
-})();
+(()=>{const e=(e,t,n,o)=>{const r=e.getBoundingClientRect();e.style.setProperty(n,t.clientX-r.left+"px"),e.style.setProperty(o,t.clientY-r.top+"px")};document.querySelectorAll(".plan").forEach(t=>t.addEventListener("pointermove",n=>e(t,n,"--mx","--my"))),document.querySelectorAll(".plan-btn, .about-actions a, .btn, .cta-btn").forEach(t=>{t.addEventListener("pointerenter",n=>e(t,n,"--bx","--by")),t.addEventListener("pointerleave",n=>e(t,n,"--bx","--by"))})})();

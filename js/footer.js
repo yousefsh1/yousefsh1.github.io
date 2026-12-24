@@ -1,11 +1,1 @@
-/* contact title: rotating word */
-(() => {
-  const words = [...document.querySelectorAll('.ft-words>span')];
-  let at = 0;
-  setInterval(() => {
-    words.forEach(w => w.classList.remove('out'));
-    words[at].classList.replace('on', 'out');
-    at = (at + 1) % words.length;
-    words[at].classList.add('on');
-  }, 2000);
-})();
+(()=>{const e=[...document.querySelectorAll(".ft-words>span")];let s=0;setInterval(()=>{e.forEach(e=>e.classList.remove("out")),e[s].classList.replace("on","out"),s=(s+1)%e.length,e[s].classList.add("on")},2e3)})();
