@@ -3,4 +3,13 @@
 .arw{width:1em;height:1em;flex:none;display:inline-block;vertical-align:-.12em;overflow:visible;transition:translate .35s,rotate .35s}
 .arw.ne{rotate:-45deg}.arw.dn{rotate:90deg}.arw.up{rotate:-90deg}.arw.lt{rotate:180deg}
 .case-hint .arw{margin-inline-start:.4em;vertical-align:-.04em}
-@media (max-width:760px){.mh-burger{flex:0 0 auto}.mh-burger .mh-word,.mh-burger .mh-lines{flex:0 0 auto}.mh-word{width:max-content;max-width:0;transition:max-width .4s cubic-bezier(.65,0,.35,1)}.mh.about .mh-word,.mh.open .mh-word{width:max-content;max-width:8em}.mh.open .mh-cta{max-width:0;padding-inline:0;margin-inline:0;overflow:hidden;transition:opacity .25s,visibility 0s .25s,max-width .45s cubic-bezier(.65,0,.35,1),padding-inline .45s,margin-inline .45s}.mh.open .mh-logo{flex:0 1 auto;min-width:0}.mh.open .mh-logo img{flex:0 0 auto}.mh.open .mh-logo span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lang-mh{flex:0 0 auto}}
+@media (max-width:760px){.mh-bar{overflow:hidden}.mh-burger{flex:0 0 auto}.mh-burger .mh-word,.mh-burger .mh-lines{flex:0 0 auto}.mh-word{width:max-content;max-width:0;transition:max-width .4s cubic-bezier(.65,0,.35,1)}.mh:is(.open,.about) .mh-word{width:max-content;max-width:8em}.mh:is(.open,.about) .mh-cta{max-width:0;padding-inline:0;margin-inline:0;overflow:hidden;transition:opacity .25s,visibility 0s .25s,max-width .45s cubic-bezier(.65,0,.35,1),padding-inline .45s,margin-inline .45s}.mh:is(.open,.about) .mh-logo{flex:0 1 auto;min-width:0}.mh:is(.open,.about) .mh-logo img{flex:0 0 auto}.mh:is(.open,.about) .mh-logo span{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lang-mh{flex:0 0 auto}}
+
+/* hero light: one soft slanted glow top-right with fine dust drifting in it */
+.sunlight{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;-webkit-mask:linear-gradient(#000 82%,#0000);mask:linear-gradient(#000 82%,#0000)}
+.sunlight i{position:absolute;display:block;border-radius:50%;translate:-50% -50%}
+.sunlight .halo{left:80%;top:2%;width:62%;height:74%;background:radial-gradient(closest-side,rgb(255 255 255/.09),rgb(255 255 255/.045) 50%,transparent)}
+.sunlight .beam{left:77%;top:8%;width:46%;height:25%;rotate:-24deg;background:radial-gradient(closest-side,rgb(255 253 248/.09),rgb(255 253 248/.045) 45%,transparent)}
+.sunlight b{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:0;animation:dust var(--t) ease-in-out var(--d) infinite}
+@keyframes dust{0%,100%{opacity:0;transform:translate(0,0)}50%{opacity:var(--o);transform:translate(var(--mx),var(--my))}}
+@media (prefers-reduced-motion:reduce){.sunlight b{animation:none;opacity:.25}}
