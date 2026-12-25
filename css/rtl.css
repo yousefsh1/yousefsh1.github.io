@@ -5,3 +5,8 @@
    line ends before the hand. */
 html[dir=rtl] .hand-left{left:auto;right:0;transform:scaleX(-1);animation-name:intro-right}
 html[dir=rtl] .hand-right{right:auto;left:0;transform:scaleX(-1);animation-name:intro-left}
+
+html[dir=rtl] .arw.ar{rotate:180deg}
+html[dir=rtl] .cta-btn .ar{margin-left:0;margin-right:8px}
+html[dir=rtl] .cta-btn:hover .ar{translate:-6px 0}
+html[dir=rtl] .about-actions .dl,html[dir=rtl] .about-actions a:hover .go{margin-left:0;margin-right:8px}
