@@ -69,3 +69,10 @@ html[dir=rtl] .pstep-note b{margin-right:0;margin-left:7px}
 html[dir=rtl] .pstep-note .chip{margin-right:0;margin-left:5px}
 html[dir=rtl] .pstep-p{text-align:right}
 }
+
+/* Mobile: Arabic notes in the pinned composition keep Ruqaa with room between words */
+@media (max-width:767px){
+  html[lang=ar] .process .pn{padding:7px 13px 8px;font-size:15px;line-height:1.55;word-spacing:.38em}
+  html[lang=ar] .process .pn b{width:19px;height:19px;font-size:14px;vertical-align:middle}
+  html[lang=ar] .process-line button span{margin-top:16px}
+}
