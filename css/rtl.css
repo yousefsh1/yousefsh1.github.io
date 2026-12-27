@@ -75,4 +75,6 @@ html[dir=rtl] .pstep-p{text-align:right}
   html[lang=ar] .process .pn{padding:7px 13px 8px;font-size:15px;line-height:1.55;word-spacing:.38em}
   html[lang=ar] .process .pn b{width:19px;height:19px;font-size:14px;vertical-align:middle}
   html[lang=ar] .process-line button span{margin-top:16px}
+  html[dir=rtl] .process .hop em{left:auto;right:calc(100% + 9px);top:-3px}
+  html[dir=rtl] .process-cursor{bottom:calc(clamp(24px,7.4vw,40px) * .86 + 84px)}
 }
