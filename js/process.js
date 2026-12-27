@@ -29,6 +29,13 @@
     const lift = Math.max(cursor.offsetTop - 50, line.clientHeight * .1);
     line.style.setProperty('--jump', air * Math.max(0, Math.min(34, lift)));
     line.style.setProperty('--tilt', `${Math.sin(2 * Math.PI * ease) * -7}deg`);
+    // phones place the arrow from the active word itself, so it keeps the same small gap above the
+    // word at every width and in both languages; desktop keeps its own bottom value in CSS
+    const wt = items[step].querySelector('b');
+    if (wt) {
+      const gap = line.getBoundingClientRect().bottom - wt.getBoundingClientRect().top;
+      line.style.setProperty('--cur-b', `${Math.round(gap + 10)}px`);
+    }
     sec.dataset.step = step;
     items.forEach((li, i) => {
       li.classList.toggle('done', i <= f + .05);

@@ -77,5 +77,4 @@ html[dir=rtl] .pstep-p{text-align:right}
   html[lang=ar] .process-line button span{margin-top:16px}
   html[dir=rtl] .process .hop em{left:auto;right:calc(100% + 9px);top:-3px}
   html[dir=rtl] .process-line{margin-top:42px}
-  html[dir=rtl] .process-cursor{bottom:calc(clamp(24px,7.4vw,40px) * .86 + 90px)}
 }
