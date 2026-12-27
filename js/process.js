@@ -2,6 +2,9 @@
 (() => {
   const sec = document.querySelector('.process');
   if (!sec) return;
+  // Below 768px the section is a stacked list of steps, not a pinned stage: there is no
+  // pin to scroll against, so none of this applies.
+  if (!matchMedia('(min-width:768px)').matches) return;
   const items = [...sec.querySelectorAll('li')];
   const line = sec.querySelector('.process-line');
   const cursor = sec.querySelector('.process-cursor');

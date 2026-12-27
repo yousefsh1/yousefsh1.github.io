@@ -184,3 +184,31 @@ linear-gradient(transparent 25%,rgb(155 145 249/.09))}
 .process-cursor.land::after,.process-cursor::after{content:none}
 .process-line li.on b{-webkit-text-stroke:0}
 @media (max-width:767px){.process-line b,.process-line li.done b{-webkit-text-stroke-width:2px}}
+
+/* --- Mobile: "How I work" is a plain vertical stack of the five steps.
+   The pinned scroll and the absolutely-positioned art only work at desktop width,
+   where the sketch and the giant word line share one stage. On a phone they crop the
+   words, push the notes off the edge and leave dead vertical gaps, so below 768px the
+   section drops the pin entirely: each step is its own card with the sketch at full
+   container width, then its note, word and paragraph in normal flow. Desktop is
+   untouched. --- */
+.process-steps{display:none}
+@media (max-width:767px){
+.process{height:auto}
+.process-pin{position:static;height:auto;display:block;padding:92px 0 4px}
+.process-head{padding:0 var(--pad)}
+.process-stage,.process-line{display:none}
+.process-steps{display:block;padding:22px var(--pad) 0}
+.pstep{position:relative;margin:0 0 16px;padding:12px 12px 16px;border:1px solid var(--line2);border-radius:18px;background:var(--panel)}
+.pstep-art{overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#0d0d11}
+.pstep-art img{display:block;width:100%;height:auto}
+.pstep-num{margin:14px 0 4px;color:var(--accent);font:600 11px/1 Syne,sans-serif;letter-spacing:2px}
+.pstep-word{display:block;font-family:Syne,sans-serif;font-weight:800;font-size:min(38px,calc((100vw - 66px)/11.3));line-height:1;text-transform:uppercase;letter-spacing:-.015em;color:var(--text);white-space:nowrap}
+.pstep-p{margin:8px 0 0;font-size:13.5px;line-height:1.6;color:var(--muted);max-width:32ch}
+.pstep-note{display:inline-block;max-width:100%;margin:14px 0 2px;padding:7px 11px;border:1px solid var(--line2);border-radius:10px;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;rotate:-1.2deg;box-shadow:1px 4px 10px #0006}
+.pstep-note b{display:inline-grid;place-items:center;width:19px;height:19px;margin-right:7px;border:1.5px solid var(--accent);border-radius:50% 46% 52% 48%;color:var(--accent);font-size:14px;vertical-align:-4px}
+.pstep-note .chip{width:11px;height:11px;margin-right:5px}
+.pstep-note .code{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.pstep-note.is-sticky{background:#ffd76a;border-color:#ffd76a;color:#14110a}
+.pstep-note.is-sticky b{border-color:#14110a;color:#14110a}
+}
