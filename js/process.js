@@ -24,7 +24,10 @@
     const air = Math.sin(Math.PI * ease);
     sec.style.setProperty('--p', now);
     line.style.setProperty('--x', `${x}px`);
-    line.style.setProperty('--jump', air * Math.max(0, Math.min(34, cursor.offsetTop - 50)));
+    // the hop height: desktop derives it from the cursor's own offset, phones from the shorter row,
+    // so both get the same proportional lift as the arrow travels between stations
+    const lift = Math.max(cursor.offsetTop - 50, line.clientHeight * .1);
+    line.style.setProperty('--jump', air * Math.max(0, Math.min(34, lift)));
     line.style.setProperty('--tilt', `${Math.sin(2 * Math.PI * ease) * -7}deg`);
     sec.dataset.step = step;
     items.forEach((li, i) => {
