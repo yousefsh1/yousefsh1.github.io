@@ -18,6 +18,7 @@ html[dir=rtl] .process-head .h2{font-size:clamp(26px,3.2vw,44px);line-height:1.4
 html[dir=rtl] .process .pb{padding:6px}
 html[dir=rtl] .process .pb em{font-size:clamp(9.5px,1.42vh,16px);line-height:1.25}
 /* the number badge opens the line on the right, so its gap belongs on its left */
+html[dir=rtl] .process .pn.sticky{text-align:right}
 html[dir=rtl] .process .pn b{margin-right:0;margin-left:8px}
 /* each line takes its direction from its own first letter, so #FABF08 stays left to right */
 html[dir=rtl] .process .pn{unicode-bidi:plaintext}
