@@ -57,13 +57,13 @@ html[dir=rtl] .process .pn.nl{font-size:13px;line-height:1.5}
    Ruqaa sets words almost touching, so word-spacing opens the gaps back up, and its
    line box is taller than Alexandria's, so line-height goes up to keep wrapped lines
    from colliding. */
-html[lang=ar] .process .pn{font-family:"Aref Ruqaa",Alexandria,"Segoe UI",Tahoma,sans-serif!important;font-weight:400;line-height:1.75;word-spacing:.22em}
+html[lang=ar] .process .pn{font-family:"Aref Ruqaa",Alexandria,"Segoe UI",Tahoma,sans-serif!important;font-weight:400;line-height:1.8;word-spacing:.3em}
 html[lang=ar] .process .pn b{font-family:Caveat,cursive!important;font-weight:500;word-spacing:0}
 
 /* Mobile stack of the process steps: the note keeps the handwritten face, the badge
    moves to the text side, and everything reads right to left. */
 @media (max-width:767px){
-html[lang=ar] .process .pstep-note{font-family:"Aref Ruqaa",Alexandria,"Segoe UI",Tahoma,sans-serif!important;font-weight:400;font-size:15.5px;line-height:1.7;word-spacing:.26em}
+html[lang=ar] .process .pstep-note{font-family:"Aref Ruqaa",Alexandria,"Segoe UI",Tahoma,sans-serif!important;font-weight:400;font-size:17px;line-height:1.75;word-spacing:.4em}
 html[dir=rtl] .pstep-word{font-size:min(44px,10.5vw)}
 html[dir=rtl] .pstep-note b{margin-right:0;margin-left:7px}
 html[dir=rtl] .pstep-note .chip{margin-right:0;margin-left:5px}
