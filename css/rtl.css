@@ -11,23 +11,32 @@ html[dir=rtl] .cta-btn .ar{margin-left:0;margin-right:8px}
 html[dir=rtl] .cta-btn:hover .ar{translate:-6px 0}
 html[dir=rtl] .about-actions .dl,html[dir=rtl] .about-actions a:hover .go{margin-left:0;margin-right:8px}
 
-/* how I work, Arabic: the handwritten notes swap sides and their arrows point the other way,
-   the giant words use the Arabic face and a size that fits the shorter words */
-@media (min-width:768px){
-html[dir=rtl] .process .pn.nl{right:auto;left:calc(100% + 28px);text-align:left}
-html[dir=rtl] .process .pn.nr{left:auto;right:calc(100% + 40px)}
-html[dir=rtl] .process .pn.nl .arr{right:auto;left:-18px}
-html[dir=rtl] .process .pn.nr .arr{left:auto;right:-30px}
-html[dir=rtl] .process .pn .arr{scale:-1 1}
-}
-html[dir=rtl] .process .hop em{left:auto;right:28px}
-html[dir=rtl] .process .pb em{line-height:1.15}
+/* How I work, Arabic. Arabic script runs wider and taller than the Latin it replaced, so
+   the sizes and offsets that work in English are pulled back until every word sits inside
+   the shape that holds it: the sticky notes, the handwritten marks, the giant step words. */
+html[dir=rtl] .process-head .h2{font-size:clamp(26px,3.2vw,44px);line-height:1.4}
+html[dir=rtl] .process .pb em{font-size:clamp(12px,2vh,19px);line-height:1.3}
+/* each line takes its direction from its own first letter, so #FABF08 stays left to right */
+html[dir=rtl] .process .pn{unicode-bidi:plaintext}
+/* the tag rides at the arrow's tail, the way it does in Figma */
+html[dir=rtl] .process .hop em{left:22px;right:auto;top:9px;font-size:11px}
 /* Arabic words are solid, not outlined: a 3px stroke on a joined script reads as a tangle,
    and the overlay that hides Syne's seams lands a hair off in RTL */
-html[dir=rtl] .process-line b{-webkit-text-stroke:0;color:#ffffff17;font-size:clamp(42px,9vh,94px);letter-spacing:0;line-height:1.5}
+html[dir=rtl] .process-line b{-webkit-text-stroke:0;color:#ffffff17;font-size:clamp(36px,7.2vh,74px);letter-spacing:0;line-height:1.35}
 html[dir=rtl] .process-line b::after{content:none}
 html[dir=rtl] .process-line li.done b{color:#9b91f94d}
 html[dir=rtl] .process-line li.on b{color:var(--text)}
-@media (max-width:767px){html[dir=rtl] .process-line b{font-size:clamp(28px,9vw,52px)}}
-html[dir=rtl] .process-head .h2{line-height:1.4}
-html[dir=rtl] .process-line button span{line-height:1.6}
+html[dir=rtl] .process-line button span{font-size:13px;line-height:1.75}
+@media (min-width:768px){
+html[dir=rtl] .process .pn{font-size:18px;line-height:1.5;width:186px}
+html[dir=rtl] .process .pn.nl{right:auto;left:calc(100% + 34px);text-align:left}
+html[dir=rtl] .process .pn.nr{left:auto;right:calc(100% + 44px)}
+html[dir=rtl] .process .pn.nl .arr{right:auto;left:-20px}
+html[dir=rtl] .process .pn.nr .arr{left:auto;right:-32px}
+html[dir=rtl] .process .pn .arr{scale:-1 1}
+}
+@media (max-width:767px){
+html[dir=rtl] .process-line b{font-size:clamp(26px,8.4vw,48px)}
+html[dir=rtl] .process .pb em{font-size:12px;line-height:1.25}
+html[dir=rtl] .process .pn.nl{font-size:13px;line-height:1.5}
+}
