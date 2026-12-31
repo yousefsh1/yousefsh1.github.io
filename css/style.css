@@ -208,11 +208,11 @@ linear-gradient(transparent 25%,rgb(155 145 249/.09))}
   height: 100%;
   width: auto;
   border-radius: 6px;
-  box-shadow: 0 0 0 1px rgba(221, 221, 221, .5), 0 0 0 6px rgba(120, 120, 120, .2);
+  box-shadow: 0 0 0 6px rgba(120, 120, 120, .2);
 }
 @media (max-width: 767px) {
   .project[data-case="codexa"] .screens img {
     border-radius: 4px;
-    box-shadow: 0 0 0 1px rgba(221, 221, 221, .5), 0 0 0 4px rgba(120, 120, 120, .2);
+    box-shadow: 0 0 0 4px rgba(120, 120, 120, .2);
   }
 }
