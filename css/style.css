@@ -202,3 +202,26 @@ linear-gradient(transparent 25%,rgb(155 145 249/.09))}
   .process-line button{padding-bottom:0}
   .process-line button span{margin-top:8px;font-size:12.5px;line-height:17px;max-width:82vw}
 }
+
+/* Codexa image panel */
+.project[data-case="codexa"] .screens {
+  position: relative;
+}
+.project[data-case="codexa"] .screens::before {
+  content: "";
+  position: absolute;
+  inset: 14px 12px;
+  background: #fff;
+  border-radius: 16px;
+  z-index: 0;
+}
+.project[data-case="codexa"] .screens img {
+  position: relative;
+  z-index: 1;
+}
+@media (max-width: 767px) {
+  .project[data-case="codexa"] .screens::before {
+    inset: 12px 8px;
+    border-radius: 4px;
+  }
+}
